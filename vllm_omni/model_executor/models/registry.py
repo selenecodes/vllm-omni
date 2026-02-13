@@ -53,6 +53,11 @@ _OMNI_MODELS = {
         "qwen3_tts",
         "Qwen3TTSModelForGeneration",
     ),
+    "IndexTTS2ForConditionalGeneration": (
+        "index_tts2",
+        "index_tts2",
+        "IndexTTS2ModelForGeneration",
+    ),
 }
 
 

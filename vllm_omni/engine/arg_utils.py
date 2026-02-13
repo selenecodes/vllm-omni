@@ -16,6 +16,9 @@ def _register_omni_hf_configs() -> None:
     try:
         from transformers import AutoConfig
 
+        from vllm_omni.model_executor.models.index_tts2.configuration_index_tts2 import (
+            IndexTTS2Config,
+        )
         from vllm_omni.model_executor.models.qwen3_tts.configuration_qwen3_tts import (
             Qwen3TTSConfig,
         )
@@ -25,6 +28,7 @@ def _register_omni_hf_configs() -> None:
 
     try:
         AutoConfig.register("qwen3_tts", Qwen3TTSConfig)
+        AutoConfig.register("index_tts2", IndexTTS2Config)
     except ValueError:
         # Already registered elsewhere; ignore.
         return
